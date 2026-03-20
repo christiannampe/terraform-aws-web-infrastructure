@@ -1,0 +1,17 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Sensitive files
+terraform.tfvars
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
